@@ -1,0 +1,38 @@
+/* JobCard.css */
+
+.job-card {
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  background: white;
+  transition: 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.job-title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.job-company {
+  color: #6b7280;
+}
+
+.job-tags {
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 5px;
+  font-size: 12px;
+}
