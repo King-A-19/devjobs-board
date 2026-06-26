@@ -1,4 +1,4 @@
-import type { Job } from "../types/job"
+import type { Job } from "../types/job";
 
 export const jobs: Job[] = [
   {
@@ -31,4 +31,4 @@ export const jobs: Job[] = [
     description: "Work across the stack.",
     postedAt: "1 week ago",
   },
-]
+];
